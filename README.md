@@ -8,7 +8,7 @@
 <br><br>
 My Personal Projects :
 <br><br>
-[Tbilisi Apartment Prices Dashboard](http://beridzeg45.pythonanywhere.com/)
+[Tbilisi Apartment Prices Dashboard](https://beridzeg45.github.io/Project_Tbilisi_Housing_Market/)
 <br>
 [Movie Recommendation System](https://beridzeg45.github.io/Project_Movies_Recommender/)
 <br>
