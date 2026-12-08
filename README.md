@@ -14,7 +14,7 @@ My Personal Projects :
 <br>
 [Comparing Country Sizes](https://beridzeg45-comparing-country-sizes.streamlit.app/)
 <br>
-[Comparative Analysis of Monthly City Temperatures V2](https://beridzeg45appcitytemp.streamlit.app/)
+[Comparative Analysis of Monthly City Temperatures](https://beridzeg45appcitytemp.streamlit.app/)
 <br>
 [Flights in the Sky Above Me](https://beridzeg45appflights.streamlit.app/)
 <br><br>
