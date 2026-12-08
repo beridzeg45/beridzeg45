@@ -10,7 +10,7 @@ My Personal Projects :
 <br><br>
 [Tbilisi Apartment Prices Dashboard](http://beridzeg45.pythonanywhere.com/)
 <br>
-[IMDB Movie Recommendation System](https://advanced-movie-recommendation-system-porject.streamlit.app/)
+[Movie Recommendation System](https://beridzeg45.github.io/Project_Movies_Recommender/)
 <br>
 [Comparing Country Sizes](https://beridzeg45-comparing-country-sizes.streamlit.app/)
 <br>
