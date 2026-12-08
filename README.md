@@ -12,9 +12,9 @@ My Personal Projects :
 <br>
 [Movie Recommendation System](https://beridzeg45.github.io/Project_Movies_Recommender/)
 <br>
-[Comparing Country Sizes](https://beridzeg45-comparing-country-sizes.streamlit.app/)
+[Comparing Country Sizes](https://beridzeg45.github.io/Project_Country_Sizes/)
 <br>
-[Comparative Analysis of Monthly City Temperatures](https://beridzeg45appcitytemp.streamlit.app/)
+[Comparative Analysis of Monthly City Temperatures](https://beridzeg45.github.io/Project_World_Cities_Temperatures/)
 <br>
 [Flights in the Sky Above Me](https://beridzeg45appflights.streamlit.app/)
 <br><br>
