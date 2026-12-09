@@ -17,6 +17,8 @@ My Personal Projects :
 [Comparative Analysis of Monthly City Temperatures](https://beridzeg45.github.io/Project_World_Cities_Temperatures/)
 <br>
 [Flights in the Sky Above Me](https://beridzeg45appflights.streamlit.app/)
+<br>
+[Weather Forecast](https://beridzeg45.github.io/Project_GigaWeather_Web/)
 <br><br>
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
