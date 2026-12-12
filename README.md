@@ -8,6 +8,8 @@
 <br><br>
 My Personal Projects :
 <br><br>
+[Georgia in Numbers](https://beridzeg45.github.io/Project_GeoStat/)
+<br>
 [Tbilisi Apartment Prices Dashboard](https://beridzeg45.github.io/Project_Tbilisi_Housing_Market/)
 <br>
 [Movie Recommendation System](https://beridzeg45.github.io/Project_Movies_Recommender/)
